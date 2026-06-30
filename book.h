@@ -16,6 +16,8 @@ Book( string newTitle, string newAuthor){  // constructor for adding a book wiht
   this->title = newTitle;
   this->author = newAuthor;
   this->id++;
+  this->next = nullptr;
+  this->previous = nullptr;
   
 }
 // getter and setter function
